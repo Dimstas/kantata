@@ -1,0 +1,30 @@
+.header{
+    padding: 22px 0 22px 0;
+}
+
+.header_row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+
+.header-menu{
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+.header-logo{
+  width: 127px;
+    height: 26px;
+    position: absolute; 
+  left: 50%;            
+  transform: translateX(-50%);
+ }
+.header-menu-icons{
+    width: 82px;
+    height: 24px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+ }

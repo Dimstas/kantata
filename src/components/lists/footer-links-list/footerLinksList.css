@@ -1,0 +1,15 @@
+.footer-links-list{
+    width: 91px;
+    height: 206px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    list-style-type: none;  
+    padding-left: 0; 
+    margin-left: 0;
+}
+
+.footer-links-list a{
+    font-size: 19px;
+    text-decoration: none;
+}

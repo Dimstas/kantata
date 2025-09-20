@@ -1,0 +1,88 @@
+.App{
+    background-color: #F4EFE1;
+;
+ }
+.container{
+
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 120px 0 120px;
+}
+.button{
+   
+    background: #828C6A;
+    border-radius: 90px;
+    font-family: 'Century Gothic';
+    font-weight: 400;
+     font-size: 16px;
+    line-height: 100%;
+    color: white
+ 
+}
+
+.button:hover{
+  background: #CFD9B6;
+  color: #4A4E41;
+}
+
+.title{
+   font-family: 'EB Garamond';
+  font-weight: 400;
+  font-style: normal;
+  font-size: 64px;
+   line-height: 110.00000000000001%;
+   color: #4A4E41;
+   margin-top: 0;
+}
+
+.section-title{
+  width: 100%;
+  text-align: center;
+}
+
+.description{
+    font-family: 'Century Gothic';
+    font-weight: 400;
+    font-style:normal;
+    font-size: 15px;
+    line-height: 150%;
+ 
+     color: #4A4E41;
+
+     
+}
+
+@font-face {
+  font-family: 'Century Gothic';
+  src: url('./../assets/fonts/Century-Gothic/Century\ Gothic.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;  
+}
+
+/* Bold */
+@font-face {
+  font-family: 'Century Gothic';
+  src: url('./../assets/fonts/Century-Gothic/Century\ Gothic\ Bold.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Italic */
+@font-face {
+  font-family: 'Century Gothic';
+  src: url('./../assets/fonts/Century-Gothic/Century\ Gothic\ Italic.otf') format('opentype');
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Bold Italic */
+@font-face {
+  font-family: 'Century Gothic';
+  src: url('./../assets/fonts/Century-Gothic/Century\ Gothic\ Bold\ Italic.otf') format('opentype');
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}

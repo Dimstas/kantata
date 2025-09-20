@@ -1,0 +1,157 @@
+.facts{
+    margin-bottom: 150px;
+     position: relative;
+    z-index: 0;
+}
+.facts-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 60px;
+   
+}
+
+.facts-title{
+position: relative
+}
+
+.facts-title::after{
+      content: "";
+      position: absolute;
+      width: 124px;
+      height: 128px;
+      top: -175px;
+      left: 956px;
+      background-image: url("./../../imgs/decors/decor7.svg");
+      z-index: -1;
+}
+
+.facts-title::before{
+      content: "";
+      position: absolute;
+      width: 117px;
+      height: 117px;
+      top: 713px;
+      left: 176px;
+      background-image: url("./../../imgs/decors/decor8.svg");
+      z-index: -2;
+}
+ 
+.facts-left-top-block{
+    width: 692px;
+    height: 292px;
+    border-top-left-radius: 120px;
+    background-color: #DAD4C4;
+    display: flex;          
+    justify-content: center;  
+    align-items: center;
+    position:relative
+
+}
+.facts-right-top-block{
+    width: 488px;
+    height: 292px;
+    background-color: #DAD4C4;
+     display: flex;          
+    justify-content: center;  
+    align-items: center;
+    position:relative
+
+ 
+}
+.facts-row{
+    display: flex;
+    gap: 20px;
+}
+.facts-left-bottom-block{
+    width: 590px;
+    height: 292px;
+    background-color: #DAD4C4;
+     display: flex;          
+    justify-content: center;  
+    align-items: center;
+}
+.facts-right-bottom-block{
+    width: 590px;
+    height: 292px;
+    border-bottom-right-radius: 120px;
+    background-color: #DAD4C4;
+     display: flex;          
+    justify-content: center;  
+    align-items: center;
+    position:relative
+
+}
+
+.facts-text-1{
+    width: 386px;
+    height: 92px;
+    padding-right: 10px;
+}
+.facts-text-2{
+    width: 318px;
+    height: 69px;
+}
+.facts-text-3{
+    width: 386px;
+    height: 92px;
+}
+.facts-text-4{
+    width: 386px;
+    height: 115px;
+}
+
+.facts-left-top-block::after{
+     content: "";
+     position: absolute;
+    width: 149px;
+    height: 246px;
+    top: 25px;
+    left: 543px;
+ 
+    background-image: url("./../../imgs/facts-decors/листик2.png");
+    z-index: 1;
+    mix-blend-mode: multiply;
+
+}
+
+.facts-left-top-block::before{
+     content: "";
+     position: absolute;
+    width: 187px;
+    height: 149px;
+    top: 143px;
+    left: 0px;
+ 
+    background-image: url("./../../imgs/facts-decors/листик1.png");
+    z-index: 1;
+    mix-blend-mode: multiply;
+
+}
+
+.facts-right-top-block::before{
+     content: "";
+     position: absolute;
+    width: 260px;
+    height: 104px;
+    top: 188px;
+    left: 0px;
+ 
+    background-image: url("./../../imgs/facts-decors/семечки.png");
+    z-index: 1;
+ 
+}
+
+.facts-right-bottom-block::before{
+     content: "";
+     position: absolute;
+    width: 290px;
+    height: 164px;
+    top: 139px;
+    left: 300px;
+ 
+    background-image: url("./../../imgs/facts-decors/ваниль.png");
+    z-index: 1;
+ 
+}

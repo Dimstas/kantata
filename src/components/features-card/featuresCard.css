@@ -1,0 +1,25 @@
+.features-card{
+    width: 387px;
+    height: 565px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  
+}
+.features-image{
+    width:100%
+}
+.features-card-content{
+    margin-top: 40px;
+    width: 300px;
+    height: 138px;
+    text-align: center;
+    
+}
+.features-card-title{
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+.features-card-descr{
+
+}

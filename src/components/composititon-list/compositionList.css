@@ -1,0 +1,29 @@
+.composition-list{
+    padding-left: 2em;  
+    width: 173px;
+    height: 312px;
+     margin-left: 122px;
+
+}
+
+.composition-list div{
+     margin-left: -1.2em;
+     margin-bottom: 15px;   
+     font-size: 19px;  
+ }
+
+.composition-list a{
+    text-decoration: none;
+
+}
+
+.composition-list li{
+    margin-bottom: 12px;
+}
+
+li::marker {
+  font-size: 1.2em;  
+  color: #CFB79F;   
+}
+ 
+

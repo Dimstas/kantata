@@ -1,0 +1,33 @@
+.footer{
+background-color: #DAD4C4;
+}
+
+.footer-container{
+    display: flex;
+}
+.footer-logo-container{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+
+
+.footer-logo{
+    max-width: 127px;
+    max-height: 27px;
+}
+
+.footer-logo-description{
+width: 243px;
+}
+
+.footer-info{
+    display: flex;
+    gap: 137px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    margin-left: 366px;
+}
+
+ 

@@ -1,0 +1,30 @@
+.weight-selector{
+     width: 296px;
+     height: 60px;
+     border-radius: 30px;
+     background-color: #FFFFFF;
+     padding: 2px 4px 2px 4px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.weight-selector-button{
+     width: 94px;
+     height: 56px;
+     border-radius: 90px;
+     color: #4A4E41;
+     background-color: #FFFFFF;
+     border: none;
+}
+
+.weight-selector-button-active{
+     background-color: #828C6A;
+     color: #FFFFFF;
+}
+
+.weight-selector-button:hover:not(.weight-selector-button-active){
+     color: #828C6A;
+     background-color: #FFFFFF;
+}
+ 

@@ -1,0 +1,29 @@
+.footer-contacts-list{
+    width: 287px;
+    height: 129px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    list-style: none;  
+    padding-left: 0; 
+    margin-left: 0;
+}
+
+li {
+  padding-left: 25px;  
+  background-repeat: no-repeat;
+  background-position: left center; 
+  margin-bottom: 5px;  
+}
+
+.icon-address{
+ background-image: url('./../../../imgs/header-and-footer-icons/addressIcon.svg');
+}
+
+.icon-phone{
+ background-image: url('./../../../imgs/header-and-footer-icons/phoneIcon.svg');
+}
+
+.icon-mail{
+ background-image: url('./../../../imgs/header-and-footer-icons/mailIcon.svg');
+}

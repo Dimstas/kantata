@@ -1,0 +1,12 @@
+.assortment{
+    margin-bottom: 150px;
+}
+.assortment-container{
+    display: flex;
+     flex-direction: column;
+}
+.assortment-cards{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}

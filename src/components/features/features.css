@@ -1,0 +1,31 @@
+.features{
+      margin-bottom: 150px;
+      position: relative;
+}
+
+.features-title{
+      position: relative;
+}
+
+.features-title::before{
+      content: "";
+      position: absolute;
+      width: 124px;
+      height: 128px;
+      top: 703px;
+      left: 0px;
+      background-image: url("./../../imgs/decors/decor3.svg");
+}
+ 
+.features-container{
+     display: flex;
+    flex-direction: column;
+ }
+ 
+.features-cards{
+     display: flex;
+     justify-content: space-between;
+     margin-top: 60px;
+    
+
+}
